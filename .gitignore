@@ -1,0 +1,52 @@
+.idea
+
+# Linux AppImage
+/app/AppDir
+/app/appimage-build
+
+.refena_inspector/
+
+/secrets
+
+# FVM Version Cache
+.fvm/
+
+# === SendFS additions ===
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*.bak
+*.bak2
+*~
+
+# Flutter / Dart build artifacts
+/app/build/
+/app/.dart_tool/
+/app/.flutter-plugins
+/app/.flutter-plugins-dependencies
+/app/.packages
+/app/pubspec.lock
+
+# Rust
+**/target/
+**/Cargo.lock
+
+# Windows runner build
+/app/windows/flutter/ephemeral/
+/app/windows/runner/Debug/
+/app/windows/runner/Release/
+
+# Portable settings written next to the exe (contains TLS private key)
+**/settings.json
+
+# Logs / scratch
+*.log
+
+# Empty git submodule placeholder
+/submodules/flutter/
+
+# Claude / AI workspace files (local-only)
+.claude/

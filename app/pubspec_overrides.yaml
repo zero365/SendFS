@@ -1,0 +1,19 @@
+dependency_overrides:
+  mockito: 5.6.4
+  test: 1.30.0
+  dart_mappable: 4.7.0
+  dart_mappable_builder: 4.7.0
+  build_runner: 2.13.0
+  device_apps:
+    git:
+      url: https://github.com/Tienisto/device_apps.git
+      ref: 5dc7956d938541254d2e175766b3b84ea38bb85b
+  pasteboard:
+    git:
+      url: https://github.com/Seidko/flutter-plugins.git
+      ref: 58748dae405df5e68a131e4905d48e75d0624be2
+      path: packages/pasteboard
+  permission_handler_windows:
+    git:
+      url: https://github.com/localsend/permission_handler_windows_noop.git
+      ref: 2dadd8afbf81e0e3e4791d7144e689555e58f649
